@@ -1,0 +1,40 @@
+check,result
+144 unique cohorts,PASS
+All rows valid,PASS
+SQL vs Python quotes,PASS
+SQL vs Python binds,PASS
+SQL vs Python renewal_due,PASS
+SQL vs Python renewed,PASS
+SQL vs Python earned_premium,PASS
+SQL vs Python incurred_loss,PASS
+SQL vs Python expenses,PASS
+Reject invalid binds,PASS
+Reject invalid renewed,PASS
+Reject invalid earned_premium,PASS
+Reject invalid incurred_loss,PASS
+Reject invalid state,PASS
+Weighted conversion,PASS
+Combined ratio,PASS
+monthly reconcile quotes,PASS
+monthly reconcile binds,PASS
+monthly reconcile renewal_due,PASS
+monthly reconcile renewed,PASS
+monthly reconcile earned_premium,PASS
+monthly reconcile incurred_loss,PASS
+monthly reconcile expenses,PASS
+segments reconcile quotes,PASS
+segments reconcile binds,PASS
+segments reconcile renewal_due,PASS
+segments reconcile renewed,PASS
+segments reconcile earned_premium,PASS
+segments reconcile incurred_loss,PASS
+segments reconcile expenses,PASS
+risk reconcile quotes,PASS
+risk reconcile binds,PASS
+risk reconcile renewal_due,PASS
+risk reconcile renewed,PASS
+risk reconcile earned_premium,PASS
+risk reconcile incurred_loss,PASS
+risk reconcile expenses,PASS
+Scenario baseline reconciles,PASS
+Duplicate cohort detected,PASS
